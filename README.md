@@ -1,4 +1,4 @@
-# synent-task4-CSV_to_Dashboard-Aadarsh
+# synent-task4-CSV_to_Dashboard-Bharath
 
 Netflix Interactive Dashboard
 ### 📌 Project Overview
